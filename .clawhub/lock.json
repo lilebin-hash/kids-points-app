@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "skills": {
+    "agent-browser": {
+      "version": "0.2.0",
+      "installedAt": 1770803375381
+    },
+    "self-improving-agent": {
+      "version": "1.0.11",
+      "installedAt": 1772549529582
+    },
+    "pdf-generator": {
+      "version": "1.0.1",
+      "installedAt": 1772549953977
+    },
+    "openclaw-tavily-search": {
+      "version": "0.1.0",
+      "installedAt": 1772551933049
+    }
+  }
+}

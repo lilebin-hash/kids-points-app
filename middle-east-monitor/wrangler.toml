@@ -1,0 +1,8 @@
+name = "middle-east-monitor"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+account_id = "5526b4340fe7353473b8a4e95532ec6a"
+
+# 每小时触发 (每小时的第0分钟)
+[triggers]
+crons = ["0 * * * *"]

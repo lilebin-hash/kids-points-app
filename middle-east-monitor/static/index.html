@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>中东局势实时监控</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header>
+        <h1>🌍 中东局势实时监控</h1>
+        <div class="last-update">最后更新: <span id="lastUpdate">加载中...</span></div>
+    </header>
+    
+    <main>
+        <div class="map-section">
+            <div id="map"></div>
+            <div class="oil-price">
+                <h3>🛢️ 国际油价</h3>
+                <div class="oil-data">
+                    <div class="oil-item">
+                        <span class="label">WTI原油:</span>
+                        <span class="value" id="wtiPrice">--</span>
+                        <span class="change" id="wtiChange">--</span>
+                    </div>
+                    <div class="oil-item">
+                        <span class="label">布伦特原油:</span>
+                        <span class="value" id="brentPrice">--</span>
+                        <span class="change" id="brentChange">--</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="news-section">
+            <h3>📰 最新新闻</h3>
+            <div class="news-list" id="newsList">
+                <div class="news-loading">加载中...</div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="data-source">数据来源: 路透社、BBC、Al Jazeera、新华社 | 每小时更新</div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+{
+  "countries": {
+    "Israel": {
+      "missileAttacks": 1523,
+      "casualties": 8432,
+      "lastUpdated": "2026-03-04T08:22:00Z"
+    },
+    "Lebanon": {
+      "missileAttacks": 892,
+      "casualties": 2341,
+      "lastUpdated": "2026-03-04T08:22:00Z"
+    },
+    "Syria": {
+      "missileAttacks": 456,
+      "casualties": 1234,
+      "lastUpdated": "2026-03-04T08:22:00Z"
+    },
+    "Iraq": {
+      "missileAttacks": 234,
+      "casualties": 567,
+      "lastUpdated": "2026-03-04T08:22:00Z"
+    },
+    "Iran": {
+      "missileAttacks": 89,
+      "casualties": 234,
+      "lastUpdated": "2026-03-04T08:22:00Z"
+    },
+    "Yemen": {
+      "missileAttacks": 167,
+      "casualties": 456,
+      "lastUpdated": "2026-03-04T08:22:00Z"
+    },
+    "Palestine": {
+      "missileAttacks": 2345,
+      "casualties": 12345,
+      "lastUpdated": "2026-03-04T08:22:00Z"
+    },
+    "Jordan": {
+      "missileAttacks": 12,
+      "casualties": 34,
+      "lastUpdated": "2026-03-04T08:22:00Z"
+    },
+    "Turkey": {
+      "missileAttacks": 5,
+      "casualties": 15,
+      "lastUpdated": "2026-03-04T08:22:00Z"
+    }
+  },
+  "oil": {
+    "wti": {
+      "price": 78.42,
+      "change": 2.34,
+      "timestamp": "2026-03-04T08:22:00Z"
+    },
+    "brent": {
+      "price": 82.15,
+      "change": 1.87,
+      "timestamp": "2026-03-04T08:22:00Z"
+    }
+  },
+  "news": [
+    {
+      "title": "委内瑞拉民众抗议美以伊朗战争",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/3/4/protests-in-venezuela-against-us-israeli-war-on-iran",
+      "time": "刚刚"
+    },
+    {
+      "title": "油价飙升：战争影响全球能源市场",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/3/4/oil-on-fire-war-impacts-global-energy-markets",
+      "time": "刚刚"
+    },
+    {
+      "title": "马克龙警告以色列不要入侵黎巴嫩",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/3/4/macron-warns-israel-against-lebanon-invasion",
+      "time": "刚刚"
+    },
+    {
+      "title": "以色列加强黎巴嫩攻击，伊朗发射数十枚导弹",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/3/4/iran-live-news-us-embassy-in-dubai-hit-israel-pounds-tehran-beirut",
+      "time": "9分钟前"
+    },
+    {
+      "title": "卡塔尔宣布逮捕伊朗IRGC潜伏小组",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/3/3/qatar-announces-arrest-of-iranian-irgc-sleeper-cells",
+      "time": "3小时前"
+    },
+    {
+      "title": "伊朗战争升级：旅客滞留，航空公司承压",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/3/3/travellers-stranded-airlines-under-pressure-as-iran-war-escalates",
+      "time": "3小时前"
+    },
+    {
+      "title": "阿曼再次推动外交：伊朗战争有'退出选项'",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/3/3/oman-calls-for-immediate-ceasefire-says-off-ramps",
+      "time": "4小时前"
+    }
+  ],
+  "lastUpdate": "2026-03-04T08:22:27Z"
+}
